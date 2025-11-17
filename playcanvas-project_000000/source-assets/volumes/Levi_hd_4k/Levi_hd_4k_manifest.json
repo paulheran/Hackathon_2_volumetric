@@ -1,0 +1,907 @@
+{
+  "name": "Levi_hd_4k",
+  "fps": 30,
+  "totalFrames": 150,
+  "frames": [
+    {
+      "frame": 0,
+      "obj": "Frame_00000_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00000_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00000_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 1,
+      "obj": "Frame_00001_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00001_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00001_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 2,
+      "obj": "Frame_00002_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00002_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00002_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 3,
+      "obj": "Frame_00003_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00003_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00003_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 4,
+      "obj": "Frame_00004_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00004_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00004_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 5,
+      "obj": "Frame_00005_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00005_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00005_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 6,
+      "obj": "Frame_00006_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00006_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00006_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 7,
+      "obj": "Frame_00007_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00007_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00007_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 8,
+      "obj": "Frame_00008_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00008_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00008_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 9,
+      "obj": "Frame_00009_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00009_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00009_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 10,
+      "obj": "Frame_00010_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00010_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00010_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 11,
+      "obj": "Frame_00011_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00011_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00011_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 12,
+      "obj": "Frame_00012_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00012_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00012_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 13,
+      "obj": "Frame_00013_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00013_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00013_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 14,
+      "obj": "Frame_00014_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00014_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00014_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 15,
+      "obj": "Frame_00015_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00015_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00015_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 16,
+      "obj": "Frame_00016_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00016_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00016_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 17,
+      "obj": "Frame_00017_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00017_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00017_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 18,
+      "obj": "Frame_00018_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00018_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00018_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 19,
+      "obj": "Frame_00019_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00019_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00019_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 20,
+      "obj": "Frame_00020_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00020_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00020_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 21,
+      "obj": "Frame_00021_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00021_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00021_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 22,
+      "obj": "Frame_00022_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00022_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00022_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 23,
+      "obj": "Frame_00023_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00023_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00023_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 24,
+      "obj": "Frame_00024_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00024_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00024_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 25,
+      "obj": "Frame_00025_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00025_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00025_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 26,
+      "obj": "Frame_00026_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00026_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00026_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 27,
+      "obj": "Frame_00027_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00027_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00027_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 28,
+      "obj": "Frame_00028_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00028_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00028_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 29,
+      "obj": "Frame_00029_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00029_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00029_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 30,
+      "obj": "Frame_00030_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00030_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00030_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 31,
+      "obj": "Frame_00031_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00031_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00031_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 32,
+      "obj": "Frame_00032_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00032_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00032_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 33,
+      "obj": "Frame_00033_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00033_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00033_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 34,
+      "obj": "Frame_00034_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00034_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00034_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 35,
+      "obj": "Frame_00035_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00035_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00035_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 36,
+      "obj": "Frame_00036_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00036_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00036_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 37,
+      "obj": "Frame_00037_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00037_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00037_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 38,
+      "obj": "Frame_00038_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00038_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00038_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 39,
+      "obj": "Frame_00039_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00039_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00039_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 40,
+      "obj": "Frame_00040_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00040_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00040_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 41,
+      "obj": "Frame_00041_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00041_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00041_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 42,
+      "obj": "Frame_00042_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00042_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00042_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 43,
+      "obj": "Frame_00043_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00043_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00043_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 44,
+      "obj": "Frame_00044_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00044_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00044_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 45,
+      "obj": "Frame_00045_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00045_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00045_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 46,
+      "obj": "Frame_00046_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00046_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00046_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 47,
+      "obj": "Frame_00047_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00047_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00047_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 48,
+      "obj": "Frame_00048_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00048_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00048_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 49,
+      "obj": "Frame_00049_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00049_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00049_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 50,
+      "obj": "Frame_00050_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00050_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00050_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 51,
+      "obj": "Frame_00051_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00051_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00051_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 52,
+      "obj": "Frame_00052_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00052_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00052_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 53,
+      "obj": "Frame_00053_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00053_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00053_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 54,
+      "obj": "Frame_00054_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00054_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00054_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 55,
+      "obj": "Frame_00055_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00055_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00055_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 56,
+      "obj": "Frame_00056_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00056_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00056_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 57,
+      "obj": "Frame_00057_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00057_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00057_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 58,
+      "obj": "Frame_00058_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00058_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00058_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 59,
+      "obj": "Frame_00059_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00059_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00059_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 60,
+      "obj": "Frame_00060_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00060_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00060_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 61,
+      "obj": "Frame_00061_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00061_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00061_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 62,
+      "obj": "Frame_00062_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00062_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00062_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 63,
+      "obj": "Frame_00063_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00063_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00063_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 64,
+      "obj": "Frame_00064_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00064_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00064_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 65,
+      "obj": "Frame_00065_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00065_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00065_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 66,
+      "obj": "Frame_00066_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00066_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00066_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 67,
+      "obj": "Frame_00067_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00067_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00067_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 68,
+      "obj": "Frame_00068_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00068_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00068_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 69,
+      "obj": "Frame_00069_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00069_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00069_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 70,
+      "obj": "Frame_00070_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00070_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00070_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 71,
+      "obj": "Frame_00071_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00071_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00071_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 72,
+      "obj": "Frame_00072_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00072_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00072_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 73,
+      "obj": "Frame_00073_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00073_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00073_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 74,
+      "obj": "Frame_00074_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00074_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00074_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 75,
+      "obj": "Frame_00075_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00075_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00075_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 76,
+      "obj": "Frame_00076_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00076_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00076_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 77,
+      "obj": "Frame_00077_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00077_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00077_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 78,
+      "obj": "Frame_00078_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00078_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00078_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 79,
+      "obj": "Frame_00079_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00079_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00079_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 80,
+      "obj": "Frame_00080_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00080_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00080_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 81,
+      "obj": "Frame_00081_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00081_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00081_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 82,
+      "obj": "Frame_00082_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00082_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00082_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 83,
+      "obj": "Frame_00083_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00083_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00083_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 84,
+      "obj": "Frame_00084_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00084_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00084_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 85,
+      "obj": "Frame_00085_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00085_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00085_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 86,
+      "obj": "Frame_00086_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00086_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00086_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 87,
+      "obj": "Frame_00087_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00087_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00087_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 88,
+      "obj": "Frame_00088_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00088_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00088_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 89,
+      "obj": "Frame_00089_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00089_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00089_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 90,
+      "obj": "Frame_00090_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00090_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00090_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 91,
+      "obj": "Frame_00091_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00091_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00091_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 92,
+      "obj": "Frame_00092_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00092_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00092_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 93,
+      "obj": "Frame_00093_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00093_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00093_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 94,
+      "obj": "Frame_00094_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00094_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00094_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 95,
+      "obj": "Frame_00095_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00095_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00095_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 96,
+      "obj": "Frame_00096_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00096_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00096_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 97,
+      "obj": "Frame_00097_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00097_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00097_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 98,
+      "obj": "Frame_00098_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00098_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00098_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 99,
+      "obj": "Frame_00099_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00099_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00099_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 100,
+      "obj": "Frame_00100_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00100_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00100_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 101,
+      "obj": "Frame_00101_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00101_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00101_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 102,
+      "obj": "Frame_00102_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00102_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00102_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 103,
+      "obj": "Frame_00103_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00103_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00103_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 104,
+      "obj": "Frame_00104_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00104_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00104_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 105,
+      "obj": "Frame_00105_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00105_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00105_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 106,
+      "obj": "Frame_00106_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00106_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00106_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 107,
+      "obj": "Frame_00107_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00107_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00107_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 108,
+      "obj": "Frame_00108_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00108_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00108_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 109,
+      "obj": "Frame_00109_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00109_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00109_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 110,
+      "obj": "Frame_00110_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00110_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00110_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 111,
+      "obj": "Frame_00111_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00111_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00111_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 112,
+      "obj": "Frame_00112_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00112_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00112_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 113,
+      "obj": "Frame_00113_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00113_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00113_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 114,
+      "obj": "Frame_00114_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00114_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00114_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 115,
+      "obj": "Frame_00115_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00115_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00115_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 116,
+      "obj": "Frame_00116_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00116_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00116_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 117,
+      "obj": "Frame_00117_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00117_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00117_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 118,
+      "obj": "Frame_00118_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00118_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00118_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 119,
+      "obj": "Frame_00119_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00119_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00119_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 120,
+      "obj": "Frame_00120_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00120_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00120_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 121,
+      "obj": "Frame_00121_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00121_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00121_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 122,
+      "obj": "Frame_00122_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00122_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00122_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 123,
+      "obj": "Frame_00123_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00123_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00123_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 124,
+      "obj": "Frame_00124_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00124_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00124_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 125,
+      "obj": "Frame_00125_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00125_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00125_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 126,
+      "obj": "Frame_00126_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00126_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00126_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 127,
+      "obj": "Frame_00127_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00127_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00127_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 128,
+      "obj": "Frame_00128_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00128_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00128_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 129,
+      "obj": "Frame_00129_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00129_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00129_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 130,
+      "obj": "Frame_00130_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00130_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00130_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 131,
+      "obj": "Frame_00131_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00131_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00131_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 132,
+      "obj": "Frame_00132_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00132_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00132_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 133,
+      "obj": "Frame_00133_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00133_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00133_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 134,
+      "obj": "Frame_00134_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00134_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00134_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 135,
+      "obj": "Frame_00135_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00135_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00135_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 136,
+      "obj": "Frame_00136_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00136_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00136_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 137,
+      "obj": "Frame_00137_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00137_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00137_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 138,
+      "obj": "Frame_00138_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00138_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00138_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 139,
+      "obj": "Frame_00139_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00139_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00139_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 140,
+      "obj": "Frame_00140_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00140_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00140_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 141,
+      "obj": "Frame_00141_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00141_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00141_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 142,
+      "obj": "Frame_00142_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00142_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00142_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 143,
+      "obj": "Frame_00143_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00143_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00143_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 144,
+      "obj": "Frame_00144_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00144_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00144_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 145,
+      "obj": "Frame_00145_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00145_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00145_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 146,
+      "obj": "Frame_00146_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00146_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00146_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 147,
+      "obj": "Frame_00147_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00147_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00147_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 148,
+      "obj": "Frame_00148_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00148_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00148_textured_hd_t_s_c_o.jpg"
+    },
+    {
+      "frame": 149,
+      "obj": "Frame_00149_textured_hd_t_s_c_o.obj",
+      "mtl": "Frame_00149_textured_hd_t_s_c_o.obj.mtl",
+      "texture": "Frame_00149_textured_hd_t_s_c_o.jpg"
+    }
+  ]
+}

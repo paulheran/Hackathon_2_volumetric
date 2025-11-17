@@ -1,0 +1,22 @@
+# Node modules
+node_modules/
+
+# PlayCanvas project metadata
+.metadata/
+*.metadata
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Build files
+*.zip
+!Levi_hd_4k.zip
+
+# Temporary files
+*.tmp
+*.log
